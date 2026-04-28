@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Sharma",
+    "category": "Singer",
+    "price": "10000",
+    "location": "Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Riya Verma",
+    "category": "Dancer",
+    "price": "15000",
+    "location": "Mumbai"
+  },
+  {
+    "id": 3,
+    "name": "DJ Rohan",
+    "category": "DJ",
+    "price": "18000",
+    "location": "Bangalore"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Iyer",
+    "category": "Speaker",
+    "price": "12000",
+    "location": "Chennai"
+  },
+  {
+    "id": 5,
+    "name": "Kabir Singh",
+    "category": "Singer",
+    "price": "25000",
+    "location": "Jaipur"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Bose",
+    "category": "Dancer",
+    "price": "20000",
+    "location": "Kolkata"
+  },
+  {
+    "id": 7,
+    "name": "DJ Nitin",
+    "category": "DJ",
+    "price": "22000",
+    "location": "Hyderabad"
+  },
+  {
+    "id": 8,
+    "name": "Meera Joshi",
+    "category": "Speaker",
+    "price": "14000",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": 9,
+    "name": "Harsh Vardhan",
+    "category": "Singer",
+    "price": "17000",
+    "location": "Pune"
+  },
+  {
+    "id": 10,
+    "name": "Tanya Kapoor",
+    "category": "Dancer",
+    "price": "16000",
+    "location": "Lucknow"
+  }
+]
